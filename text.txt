@@ -1,0 +1,17 @@
+for Post
+{
+  "title": "My First Blog Post",
+  "content": "Today I successfully built my first Blog API using Node.js, Express and MongoDB.",
+  "imageUrl": "https://picsum.photos/seed/blog/640/360"
+}
+
+
+for patch 
+{
+  "title": "My Updated Blog Post"
+}
+
+missing request Post
+{
+  "title": "Testing Missing Content"
+}
